@@ -34,13 +34,19 @@ With closet
 
 ***
 ## System modeling 
-### scenario
+### Scenario
 ①. First, join to our system with ID, Password and your extra information. User data send to our database, save safely. Only developers and manager have a qualification to access data.
+
 ②. If you are already member of our system, then you can join by entering your ID and password. Our system check your ID and password whether they are valid or not.
+
 ③. Then, you can save your clothes in your albums into closet or use camera to take pictures of your clothes. You can access camera in our app. 
+
 ④. When register your clothes, you may input information of your clothes. You should input category, color, style of your clothes. Style means style of your clothes which style is casual style, formal style, athletics style.
+
 ⑤. In your closet, we show your registered clothes as a list by categories based on information about clothes. Also you can delete your clothes in closet.
+
 ⑥. If you register your clothes into closet, Grabcut algorithm is implementing to remove background of your picture. Only the clothes pictures are saving in closet. Also the data of clothes pictures send to database.
+
 ⑦. Using the clothes in your closet, you can make your own coordinates. You can check your clothes whether they are harmonious or not. Also, if you like matching of clothes, you can save that coordinate to your favorites. You can see your favorite stylists.
 
 ### Activity diagram
@@ -57,15 +63,18 @@ Inside the system, there has many functions such as login, sign up, closet, make
 ![image](https://user-images.githubusercontent.com/57340671/114292356-e1f50500-9ac8-11eb-89fd-ab853f211a1c.png)
 
 ### Sequence diagram
+
 ![image](https://user-images.githubusercontent.com/57340671/114292361-ee795d80-9ac8-11eb-94fb-1a3a41c7c4b2.png)
 ![image](https://user-images.githubusercontent.com/57340671/114292364-f33e1180-9ac8-11eb-8e43-b010f45c1d92.png)
 
 ### Class diagram
+
 ![image](https://user-images.githubusercontent.com/57340671/114292368-fcc77980-9ac8-11eb-9ccf-45052867ce09.png)
 ![image](https://user-images.githubusercontent.com/57340671/114292371-0355f100-9ac9-11eb-87f3-f7946adb62a0.png)
 ![image](https://user-images.githubusercontent.com/57340671/114292374-0bae2c00-9ac9-11eb-939d-376ce04764f0.png)
 
 ### Data-driven modeling
+
 ![image](https://user-images.githubusercontent.com/57340671/114292380-1ff22900-9ac9-11eb-90c3-433086ce2cb9.png)
 ![image](https://user-images.githubusercontent.com/57340671/114292381-24b6dd00-9ac9-11eb-9040-3080521d2acb.png)
 
@@ -77,6 +86,7 @@ Inside the system, there has many functions such as login, sign up, closet, make
 ![image](https://user-images.githubusercontent.com/57340671/114292387-313b3580-9ac9-11eb-9191-47bc193adbe7.png)
 
 ## Analysis object model
+
 ![image](https://user-images.githubusercontent.com/57340671/114292413-5def4d00-9ac9-11eb-882b-67617d4ff0d8.png)
 ![image](https://user-images.githubusercontent.com/57340671/114292414-634c9780-9ac9-11eb-9992-93aabcc765bb.png)
 
@@ -115,66 +125,81 @@ We will do maintenance based on the four methods described earlier. We are plann
 
 ### Architecture views
 - Logical view
+
 ![image](https://user-images.githubusercontent.com/57340671/114292470-ad357d80-9ac9-11eb-9405-665a8c5b1b56.png)
 
 - Development view
+
 ![image](https://user-images.githubusercontent.com/57340671/114292475-b292c800-9ac9-11eb-9f2c-92b4cc272406.png)
 
 - Physical view
+
 ![image](https://user-images.githubusercontent.com/57340671/114292478-b4f52200-9ac9-11eb-917d-e0399038938e.png)
 ![image](https://user-images.githubusercontent.com/57340671/114292479-b6bee580-9ac9-11eb-9eae-edf95b1fd7e5.png)
 
 - Usecase diagram
+
 ![image](https://user-images.githubusercontent.com/57340671/114292481-b9213f80-9ac9-11eb-862d-43480c5ffe6f.png)
 
 ### Architecture patterns
 - Layered architecture pattern
+
 ![image](https://user-images.githubusercontent.com/57340671/114292484-bde5f380-9ac9-11eb-9d36-35843a7f2cd6.png)
 
 - Repository architecture pattern
+
 ![image](https://user-images.githubusercontent.com/57340671/114292489-c0484d80-9ac9-11eb-96fb-0b3c9c87816b.png)
 
 - Client-Server architecture pattern
+
 ![image](https://user-images.githubusercontent.com/57340671/114292491-c2aaa780-9ac9-11eb-8159-d16461ece9de.png)
 
 ### Application architecture
 - Transaction processing system
+
 ![image](https://user-images.githubusercontent.com/57340671/114292493-c8a08880-9ac9-11eb-99ce-2324c1a743d3.png)
 
 
 ***
 ## Design and implementation
+
 ![image](https://user-images.githubusercontent.com/57340671/114292578-64ca8f80-9aca-11eb-9332-bd5c62bd0051.png)
+
 Splash : It is the first loading screen that appears when you start an application.
 Main login : It is the main screen with ID entry, password entry, login, membership registration, ID finding, and password finding functions.
 Main register : It is a membership function and requires user to enter user’s name, ID, password, password confirmation, and email.
 Check for duplicate IDs	: It indicates duplication of ID when sign up.
 
 ![image](https://user-images.githubusercontent.com/57340671/114292582-698f4380-9aca-11eb-9af6-7b2c20378985.png)
+
 Check for duplicate IDs : It checks the password again when signing up as a member.
 Find ID : It is a screen that helps you find your ID. You must enter a name and email.
 Find password : It is a screen that helps you find your Password. You must enter a name, ID and email.
 Main home : It is the main screen that decides whether to register or see outfit registered in the closet.
 
 ![image](https://user-images.githubusercontent.com/57340671/114292613-a3604a00-9aca-11eb-99c4-3c2ee4b93f7d.png)
+
 Main closet : It is the main wardrobe and can be classified by category such as top, bottom, outer, and shoes.
 Search for top of criteria : It is once again classified as design, color, style in top.
 Searched clothes output : It is the output that came out after searching sweet shirts, black and daily styles among top.
 Clothes information : It shows the details of the clothes
 
 ![image](https://user-images.githubusercontent.com/57340671/114292615-a5c2a400-9aca-11eb-997d-a6e53f210c3a.png)
+
 Main Register clothes : It is the screen for registering clothes. It provides photo addition, photo cutting function and can be categorized by selecting clothing type, detail, color, and style.
 Register clothes : It is a screen where user can decide whether to take a picture and register user’s clothes or the clothes that already exist in the album.
 Selected clothes : This is the screen where I chose the picture. You can register your name and cut the background.
 Remove background : It is the screen after the background has been deleted.
 
 ![image](https://user-images.githubusercontent.com/57340671/114292618-a78c6780-9aca-11eb-87f9-b175ecf5bb99.png)
+
 Register after entering information : It is a screen for registering an outer and can be classified in various ways.
 Search for outer of criteria : This screen allows you to search for an outer according to its classification.
 Selected clothes : This is the screen where the search result came out.
 Main cody : This is the main body screen and can determine the type of clothing, details, color and style.
 
 ![image](https://user-images.githubusercontent.com/57340671/114292619-a9562b00-9aca-11eb-8fbc-16fd6f6e12b2.png)
+
 Recall previous cody : This is a screen that calls up the previously made stylist. It supports face change, return, and save.
 Search for top of criteria : This screen allows you to search for a top according to its classification.
 Selected clothes output	: This is the screen where the search result came out.
